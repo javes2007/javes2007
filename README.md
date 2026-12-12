@@ -5,13 +5,13 @@
 
 ### SYSTEMS · SOFTWARE DEVELOPMENT · NETWORKS
 
-Building practical solutions through software, technology and continuous learning.
+Building practical solutions through software, technology and continuous learning.\n\n[🌐 Personal website](https://javes2007.github.io/) · [GitHub projects](https://github.com/javes2007?tab=repositories)
 
 [![GitHub](https://img.shields.io/badge/GitHub-javes2007-181717?style=for-the-badge&logo=github)](https://github.com/javes2007)
 [![Location](https://img.shields.io/badge/Location-Colombia-0A66C2?style=for-the-badge)](#)
 [![Focus](https://img.shields.io/badge/Focus-Software%20%26%20Networks-6C63FF?style=for-the-badge)](#)
 
-[▶ View my 3D animated profile background](https://app.heygen.com/videos/9c3e4ce2bac849baa0c99ed0c3555005)
+[🌐 Visit my personal website — Javes Vega](https://javes2007.github.io/)
 
 </div>
 
