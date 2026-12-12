@@ -11,6 +11,8 @@ Building practical solutions through software, technology and continuous learnin
 [![Location](https://img.shields.io/badge/Location-Colombia-0A66C2?style=for-the-badge)](#)
 [![Focus](https://img.shields.io/badge/Focus-Software%20%26%20Networks-6C63FF?style=for-the-badge)](#)
 
+[▶ View my 3D animated profile background](https://app.heygen.com/videos/9c3e4ce2bac849baa0c99ed0c3555005)
+
 </div>
 
 ---
@@ -19,11 +21,23 @@ Building practical solutions through software, technology and continuous learnin
 
 I'm a systems and networks student interested in software development, infrastructure and emerging technologies. I enjoy turning ideas into functional projects, learning by building, and solving technical problems.
 
-- 🎓 Systems and Networks — Instituto Tecnológico San Agustín.
+- 🎓 Technical Labor Training in Systems and Networks — Instituto Tecnológico San Agustín (in progress).
+- 🎓 Academic High School Diploma — I.E. Manuel Ruiz Álvarez (2024).
 - 🤖 Robotics training — Universidad Pontificia Bolivariana (UPB), Montería.
-- 🧠 Learning about artificial intelligence and cybersecurity.
 - 💻 Building web applications, database-backed systems and practical tools.
 - 🌱 Focused on strengthening my skills through real projects and continuous learning.
+
+## Education & training
+
+| Program / course | Institution / platform | Status |
+|---|---|---|
+| Técnico Laboral en Sistemas y Redes | Instituto Tecnológico San Agustín | In progress |
+| Bachiller Académico (2024) | I.E. Manuel Ruiz Álvarez | Completed |
+| Robótica | Universidad Pontificia Bolivariana (UPB), Montería | Training |
+| Introduction to Artificial Intelligence | — | Course |
+| Introduction to Cybersecurity | — | Course |
+| Developing Interpersonal Skills | IBM — Coursera | Course |
+| Montaje y Configuración de Sistemas de Seguridad CCTV | — | Course |
 
 ## Technical toolkit
 
