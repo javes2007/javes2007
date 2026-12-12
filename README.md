@@ -29,15 +29,22 @@ I'm a systems and networks student interested in software development, infrastru
 
 ## Education & training
 
-| Program / course | Institution / platform | Status |
+| Program | Institution | Period / status |
 |---|---|---|
-| Técnico Laboral en Sistemas y Redes | Instituto Tecnológico San Agustín | In progress |
-| Bachiller Académico (2024) | I.E. Manuel Ruiz Álvarez | Completed |
-| Robótica | Universidad Pontificia Bolivariana (UPB), Montería | Training |
-| Introduction to Artificial Intelligence | — | Course |
-| Introduction to Cybersecurity | — | Course |
-| Developing Interpersonal Skills | IBM — Coursera | Course |
-| Montaje y Configuración de Sistemas de Seguridad CCTV | — | Course |
+| Técnico Laboral en Sistemas y Redes | Instituto Tecnológico San Agustín | In progress · Started 2024 |
+| Bachiller Académico | I.E. Manuel Ruiz Álvarez | Completed · 2024 |
+| Robótica | Universidad Pontificia Bolivariana (UPB), Montería | Training completed · year not specified |
+
+## Certifications & courses
+
+| Course / certification | Issuing institution or platform | Date / details |
+|---|---|---|
+| Developing Interpersonal Skills | IBM Skills Network · delivered through Coursera | December 13, 2024 · [Verify certificate](https://coursera.org/verify/AQS9JNW7UC9X) |
+| Montaje y Configuración de Sistemas de Seguridad CCTV | Instituto Tecnológico San Agustín | October 8, 2025 · 8 hours · Montería |
+| Introduction to Artificial Intelligence | Listed in my training record | Course · certificate issuer/date not confirmed |
+| Introduction to Cybersecurity | Listed in my training record | Course · certificate issuer/date not confirmed |
+
+*Course titles without a verifiable certificate issuer or date are identified transparently and are not presented as independently verified credentials.*
 
 ## Technical toolkit
 
