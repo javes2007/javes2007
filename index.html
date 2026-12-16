@@ -97,14 +97,94 @@
 .tag-a{top:15%;left:0}
 .tag-b{right:0;top:61%}
 .tag-c{bottom:12%;left:12%}
-@keyframes float{0%,100%{transform:translateY(0) rotate(-4deg)}
-    #scene{display:block!important}\n    .orbital{display:grid;perspective:900px}
-    .core{animation:float 8s ease-in-out infinite}
-    .orbit-tag{font-family:inherit;letter-spacing:.12em}
-    .tag-a{left:0}.tag-b{right:0}.tag-c{bottom:12%}
-    .noise,.veil{pointer-events:none}
-    @media(max-width:850px){.hero-aside{display:none}.orbital{grid-row:1;height:360px}.hero-copy{grid-row:2}}
-    @media(max-width:600px){.orbital{display:grid;height:290px;max-width:100%;overflow:visible}.orbit-tag{font-size:8px}.tag-a{left:0}.tag-b{right:0}.tag-c{bottom:6%}}
+
+@keyframes float{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-16px) rotate(4deg)}}
+#scene{display:block!important}
+.orbital{display:grid;perspective:900px;min-width:0}
+.core{animation:float 8s ease-in-out infinite}
+.orbit-tag{font-family:inherit;letter-spacing:.12em;max-width:45%;white-space:normal;text-align:center;line-height:1.5}
+.tag-a{left:0}.tag-b{right:0}.tag-c{bottom:12%}
+@media(max-width:1000px){
+  .wrap{width:calc(100% - 40px)}
+  .hero{grid-template-columns:minmax(0,1.05fr) minmax(300px,.95fr);gap:16px}
+  h1{font-size:clamp(58px,8vw,88px)}
+  .orbital{height:400px}
+  .navlinks{gap:16px}
+}
+@media(max-width:850px){
+  .hero{grid-template-columns:1fr;min-height:auto;padding:58px 0 76px;gap:8px}
+  .orbital{grid-row:1;height:340px;width:100%;max-width:520px;justify-self:center}
+  .hero-copy{grid-row:2}
+  .section-head{align-items:flex-start;flex-direction:column}
+  .about-grid{grid-template-columns:1fr}
+  .contact{align-items:flex-start;flex-direction:column}
+  .scroll{display:none}
+}
+@media(max-width:600px){
+  .wrap{width:calc(100% - 32px)}
+  .nav{height:auto;min-height:64px;gap:10px;flex-wrap:wrap;padding:12px 0}
+  .brand{font-size:17px;flex:0 0 auto}
+  .navlinks{display:flex;flex:1;justify-content:flex-end;gap:clamp(7px,2.2vw,13px);font-size:clamp(7px,2vw,9px);white-space:nowrap}
+  .nav-cta{display:none}
+  .hero{padding:35px 0 64px;gap:0}
+  .profile-intro{gap:10px;align-items:center}
+  .profile-photo{width:52px;height:52px;flex:0 0 52px}
+  .eyebrow{font-size:8px;letter-spacing:.1em;gap:7px}
+  .eyebrow:before{width:16px}
+  .orbital{height:285px;max-width:390px;overflow:visible}
+  .core{width:58%;max-width:220px}
+  .core-label strong{font-size:62px}
+  .core-label small{font-size:7px;letter-spacing:.04em}
+  .orbit-tag{font-size:8px;padding:7px 9px;max-width:43%}
+  .tag-a{top:8%;left:0}
+  .tag-b{top:65%;right:0}
+  .tag-c{bottom:5%;left:2%}
+  h1{font-size:clamp(52px,15.5vw,76px);margin:20px 0}
+  .lead{font-size:13px;line-height:1.8}
+  .availability{font-size:8px;letter-spacing:.04em}
+  .actions{gap:9px;margin-top:24px}
+  .btn{font-size:10px;padding:12px 13px}
+  .micro{font-size:8px;margin-top:26px}
+  section{padding:68px 0}
+  .section-head{gap:12px;margin-bottom:28px}
+  .section-head h2{font-size:clamp(32px,9vw,44px)}
+  .section-head p{font-size:12px}
+  .glass{padding:20px}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .fact{padding:13px;min-width:0}
+  .fact span{font-size:8px;line-height:1.5}
+  .project-grid,.timeline{grid-template-columns:1fr;gap:12px}
+  .project{min-height:0}
+  .project h3{font-size:21px;margin:18px 0 8px}
+  .project p{font-size:12px}
+  .project-links{gap:14px}
+  .project-links a{font-size:9px}
+  .edu{padding:20px 18px 20px 24px}
+  .contact{padding:24px 20px}
+  .social-links{gap:8px}
+  .social-links a{font-size:9px;padding:9px 10px}
+  .footer{font-size:8px;line-height:1.9;overflow-wrap:anywhere}
+  .whatsapp-float{right:14px;bottom:14px;padding:12px}
+}
+@media(max-width:380px){
+  .wrap{width:calc(100% - 26px)}
+  .navlinks{gap:6px;font-size:7px}
+  .brand{font-size:15px}
+  .profile-photo{width:46px;height:46px;flex-basis:46px}
+  .eyebrow{font-size:7px}
+  .orbital{height:255px}
+  .orbit-tag{font-size:7px;padding:6px 7px}
+  .core-label strong{font-size:54px}
+  h1{font-size:51px}
+  .actions .btn{font-size:9px;padding:11px 10px}
+}
+@media(orientation:landscape) and (max-height:500px) and (max-width:900px){
+  .hero{padding-top:28px}
+  .orbital{height:230px}
+}
+@media(prefers-reduced-motion:reduce){
+  .core{animation:none!important}
+}
 
   </style>
 </head>
