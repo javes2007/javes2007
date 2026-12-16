@@ -1,101 +1,96 @@
-<!-- PROFILE HEADER -->
+<!-- PROFILE README · JAVES VEGA -->
+
 <div align="center">
 
-# JAVES VEGA
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:172554,100:6D28D9&height=190&section=header&text=JAVES%20VEGA&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Systems%20Engineering%20%7C%20Software%20Development%20%7C%20Networks&descAlignY=60&descSize=15" width="100%" alt="Javes Vega profile header"/>
 
-### SYSTEMS · SOFTWARE DEVELOPMENT · NETWORKS
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Systems+and+Networks+Student;Building+useful+software+projects;Exploring+AI%2C+Cybersecurity+and+Robotics;Learning+by+building%2C+one+project+at+a+time" alt="Typing introduction"/>
+</a>
 
-Building practical solutions through software, technology and continuous learning.\n\n[🌐 Personal website](https://javes2007.github.io/) · [GitHub projects](https://github.com/javes2007?tab=repositories)
-
-[![GitHub](https://img.shields.io/badge/GitHub-javes2007-181717?style=for-the-badge&logo=github)](https://github.com/javes2007)
-[![Location](https://img.shields.io/badge/Location-Colombia-0A66C2?style=for-the-badge)](#)
-[![Focus](https://img.shields.io/badge/Focus-Software%20%26%20Networks-6C63FF?style=for-the-badge)](#)
-
-[🌐 Visit my personal website — Javes Vega](https://javes2007.github.io/)
+<p>
+  <a href="https://javes2007.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://github.com/javes2007?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
+  <img src="https://img.shields.io/badge/Location-Colombia-0A66C2?style=for-the-badge" alt="Location Colombia"/>
+</p>
 
 </div>
 
 ---
 
-## About
+## 👨‍💻 About me
 
-I'm a systems and networks student interested in software development, infrastructure and emerging technologies. I enjoy turning ideas into functional projects, learning by building, and solving technical problems.
+I'm a Systems and Networks student interested in software development, infrastructure, artificial intelligence and cybersecurity. I enjoy learning through practical projects and turning ideas into useful digital solutions.
 
 - 🎓 Technical Labor Training in Systems and Networks — Instituto Tecnológico San Agustín (in progress).
-- 🎓 Academic High School Diploma — I.E. Manuel Ruiz Álvarez (2024).
 - 🤖 Robotics training — Universidad Pontificia Bolivariana (UPB), Montería.
-- 💻 Building web applications, database-backed systems and practical tools.
-- 🌱 Focused on strengthening my skills through real projects and continuous learning.
+- 🧠 Learning about artificial intelligence and cybersecurity.
+- 🛠️ Interested in web applications, databases, automation and technical support.
+- 🌱 Focused on continuous learning and building real-world projects.
 
-## Education & training
+## 🧰 Tech stack
 
-| Program | Institution | Period / status |
-|---|---|---|
-| Técnico Laboral en Sistemas y Redes | Instituto Tecnológico San Agustín | In progress · Started 2024 |
-| Bachiller Académico | I.E. Manuel Ruiz Álvarez | Completed · 2024 |
-| Robótica | Universidad Pontificia Bolivariana (UPB), Montería | Training completed · year not specified |
-
-## Certifications & courses
-
-| Course / certification | Issuing institution or platform | Date / details |
-|---|---|---|
-| Developing Interpersonal Skills | IBM Skills Network · delivered through Coursera | December 13, 2024 · [Verify certificate](https://coursera.org/verify/AQS9JNW7UC9X) |
-| Montaje y Configuración de Sistemas de Seguridad CCTV | Instituto Tecnológico San Agustín | October 8, 2025 · 8 hours · Montería |
-| Introduction to Artificial Intelligence | Listed in my training record | Course · certificate issuer/date not confirmed |
-| Introduction to Cybersecurity | Listed in my training record | Course · certificate issuer/date not confirmed |
-
-*Course titles without a verifiable certificate issuer or date are identified transparently and are not presented as independently verified credentials.*
-
-## Technical toolkit
+<div align="center">
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+<img src="https://skillicons.dev/icons?i=python,java,php,js,html,css" alt="Programming languages"/>
 
-**Frameworks and platforms**
+**Frameworks, databases and tools**
 
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-**Databases and tools**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Systems%20%26%20Networks](https://img.shields.io/badge/Systems%20%26%20Networks-34495E?style=flat-square)
-
-## Selected projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [StyleAI](https://github.com/javes2007/StyleAI) | Image and style advisory application. | Web · AI integration |
-| [GTS_Fashion](https://github.com/javes2007/GTS_Fashion) | Fashion store system with product and sales management. | PHP · MySQL |
-| [Biblioteca-Virtual](https://github.com/javes2007/Biblioteca-Virtual) | Virtual library with user and lending workflows. | PHP · MySQL |
-| [perfumeria](https://github.com/javes2007/perfumeria) | Perfume store web project. | PHP |
-
-## GitHub activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=javes2007&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://streak-stats.demolab.com?user=javes2007&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub contribution streak" />
-
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=javes2007&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most used languages" />
+<img src="https://skillicons.dev/icons?i=flask,mysql,postgres,git,github,vscode,androidstudio,vercel" alt="Frameworks and tools"/>
 
 </div>
 
----
+## 🚀 Featured projects
+
+| Project | What I'm building |
+|---|---|
+| [Asistente Javes](https://github.com/javes2007/asistente-javes) | Android assistant focused on AI-powered interaction and voice features. |
+| [Asesor de imagen](https://github.com/javes2007/asesor-imagen) | Image-advisory application with a web frontend and API backend. |
+| [StyleAI](https://github.com/javes2007/StyleAI) | AI-assisted fashion and image-advisory experience. |
+| [Biblioteca Virtual](https://github.com/javes2007/Biblioteca-Virtual) | Web-based library management project. |
+| [GTS Fashion](https://github.com/javes2007/GTS_Fashion) | Fashion commerce and management system built with PHP and MySQL. |
+| [Productos Naturales](https://github.com/javes2007/productos-naturales-) | Online store project for natural products. |
+| [Miusic](https://github.com/javes2007/Miusic) | Interactive music-learning and instrument-playing app concept. |
+
+## 📊 GitHub analytics
 
 <div align="center">
 
-### Always learning. Always building.
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=javes2007&show_icons=true&rank_icon=github&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=8957E5&text_color=C9D1D9" alt="GitHub statistics"/>
+<img height="170" src="https://streak-stats.demolab.com?user=javes2007&theme=github-dark-blue&hide_border=true&background=0D1117&ring=8957E5&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub contribution streak"/>
 
-[Explore my repositories](https://github.com/javes2007?tab=repositories) · [View my activity](https://github.com/javes2007)
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=javes2007&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most used programming languages"/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=javes2007&bg_color=0D1117&color=C9D1D9&line=8957E5&point=58A6FF&area=true&hide_border=true" alt="GitHub activity graph"/>
+
+</div>
+
+## 🎓 Education & training
+
+| Program | Institution | Status |
+|---|---|---|
+| Técnico Laboral en Sistemas y Redes | Instituto Tecnológico San Agustín | In progress |
+| Robótica | Universidad Pontificia Bolivariana (UPB), Montería | Training completed |
+| Bachiller Académico | I.E. Manuel Ruiz Álvarez | Completed · 2024 |
+
+## 📜 Courses & certifications
+
+- **Developing Interpersonal Skills** — IBM Skills Network / Coursera · [Verify certificate](https://coursera.org/verify/AQS9JNW7UC9X).
+- **Montaje y Configuración de Sistemas de Seguridad CCTV** — Instituto Tecnológico San Agustín · October 2025.
+- **Introduction to Artificial Intelligence** — Course completed.
+- **Introduction to Cybersecurity** — Course completed.
+
+## 🤝 Connect
+
+<div align="center">
+
+<a href="https://github.com/javes2007"><img src="https://img.shields.io/badge/GitHub-javes2007-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://javes2007.github.io/"><img src="https://img.shields.io/badge/Portfolio-Javes%20Vega-8957E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+
+### Always learning. Always building. ⚡
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,55:172554,100:0D1117&height=100&section=footer" width="100%" alt="Decorative footer"/>
 
 </div>
